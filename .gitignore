@@ -1,0 +1,14 @@
+# Sistemaa
+.DS_Store
+Thumbs.db
+
+#Vídeos en bruto y proyectos editados
+*.mp4
+*.mov
+*.mkv
+*.drp
+*.prproj
+
+#Datos privados
+.env
+privado/
